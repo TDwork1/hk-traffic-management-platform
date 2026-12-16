@@ -1,0 +1,241 @@
+/* ============================================================================
+   TDAS 6.0 Administrative (6.1 - 6.4) Stylesheet
+   System Health, Accuracy QA, User Management & Role Management (Vanilla CSS)
+   ============================================================================ */
+
+.adm-scroll-page {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 4-Column Admin KPI Strip */
+.adm-kpi-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.adm-kpi-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-12);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Status Pills */
+.adm-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.adm-status-pill.healthy,
+.adm-status-pill.active,
+.adm-status-pill.pass {
+  background: rgba(32, 169, 116, 0.18);
+  color: #43c78f;
+  border: 1px solid rgba(67, 199, 143, 0.35);
+}
+
+.adm-status-pill.degraded,
+.adm-status-pill.warning,
+.adm-status-pill.pending,
+.adm-status-pill.review {
+  background: rgba(242, 169, 59, 0.18);
+  color: #f7bc2d;
+  border: 1px solid rgba(247, 188, 45, 0.35);
+}
+
+.adm-status-pill.critical,
+.adm-status-pill.suspended,
+.adm-status-pill.recalibrate {
+  background: rgba(217, 79, 92, 0.2);
+  color: #fa8b94;
+  border: 1px solid rgba(239, 101, 114, 0.4);
+}
+
+/* Mini Uptime Sparkbars (6.1 System Health) */
+.adm-sparkbars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 16px;
+}
+
+.adm-sparkbar {
+  width: 4px;
+  border-radius: 1.5px;
+}
+
+/* 2-Column Split Layouts */
+.adm-grid-main {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 12px;
+}
+
+.adm-grid-equal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Admin Data Table */
+.adm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.adm-table th {
+  text-align: left;
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-default);
+  white-space: nowrap;
+}
+
+.adm-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.adm-table tbody tr:hover td {
+  background: var(--bg-subcard);
+}
+
+/* User Avatar Chip */
+.adm-user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+/* 6.4 Role Management Split */
+.adm-role-layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 295px 1fr;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.adm-role-list-col {
+  height: 100%;
+  overflow-y: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-12);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.adm-role-editor-col {
+  height: 100%;
+  overflow-y: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-12);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.adm-perm-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.adm-perm-matrix th {
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-default);
+  text-align: center;
+}
+
+.adm-perm-matrix th:first-child {
+  text-align: left;
+}
+
+.adm-perm-matrix td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.adm-perm-matrix td:first-child {
+  text-align: left;
+}
+
+.adm-perm-check {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary-400);
+  cursor: pointer;
+}
+
+/* Modal Dialog Overlay (User Add/Edit & Custom Role) */
+.adm-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-scrim);
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.adm-modal-card {
+  width: 100%;
+  max-width: 470px;
+  background: var(--bg-popover);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-16);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-popover);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 1180px) {
+  .adm-kpi-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .adm-grid-main,
+  .adm-grid-equal {
+    grid-template-columns: 1fr;
+  }
+}

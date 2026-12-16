@@ -1,0 +1,176 @@
+/* ============================================================================
+   TDAS 0.0 Design Language System — Foundation Tokens (V1.0)
+   Exact hex palette, typography scale, spacing & radius tokens from Figma DLS
+   ============================================================================ */
+
+:root {
+  /* Primary — Blue Teal */
+  --primary-50: #e7f9fc;
+  --primary-100: #cdeff5;
+  --primary-200: #9bdeea;
+  --primary-300: #68c8d8;
+  --primary-400: #36aec2;
+  --primary-500: #0a819b;
+  --primary-600: #086d83;
+  --primary-700: #055869;
+  --primary-800: #034451;
+  --primary-900: #022f38;
+  --primary-950: #011f26;
+
+  /* Neutral */
+  --neutral-0: #ffffff;
+  --neutral-50: #f8fafb;
+  --neutral-100: #f1f5f7;
+  --neutral-200: #e2e8eb;
+  --neutral-300: #cbd5da;
+  --neutral-400: #aebcc3;
+  --neutral-500: #8a9aa2;
+  --neutral-600: #6c7d86;
+  --neutral-700: #52656e;
+  --neutral-800: #3c4d55;
+  --neutral-900: #2b3940;
+  --neutral-950: #18242a;
+
+  /* Traffic 5-Level Legend (Default) */
+  --traffic-free: #00996c;
+  --traffic-light: #00da89;
+  --traffic-slow: #ffc44e;
+  --traffic-congested: #ff504c;
+  --traffic-severe: #b90e1f;
+
+  /* Semantic */
+  --green-50: #eafbf3;
+  --green-400: #43c78f;
+  --green-500: #20a974;
+  --green-600: #16885d;
+
+  --amber-400: #f7bc2d;
+  --amber-500: #f2a93b;
+  --amber-600: #d88918;
+
+  --red-400: #fa8b94;
+  --red-500: #ef6572;
+  --red-600: #d94f5c;
+  --red-700: #bd3746;
+
+  /* Supporting */
+  --blue-400: #82a7f8;
+  --blue-500: #5b8def;
+  --blue-600: #4476d9;
+
+  --purple-400: #9381f7;
+  --purple-500: #7c6fe8;
+
+  --pink-400: #f871a8;
+  --pink-500: #e06c9f;
+
+  --sky-400: #38bdf8;
+  --sky-500: #0ea5e9;
+
+  --teal-400: #26d6b3;
+  --teal-500: #00ad8e;
+
+  /* Spacing Scale (spacing-01 to spacing-12) */
+  --space-01: 2px;
+  --space-02: 4px;
+  --space-03: 8px;
+  --space-04: 12px;
+  --space-05: 16px;
+  --space-06: 20px;
+  --space-07: 24px;
+  --space-08: 32px;
+  --space-09: 40px;
+  --space-10: 48px;
+  --space-11: 64px;
+  --space-12: 80px;
+
+  /* Border Radius Scale */
+  --radius-2: 2px;
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-32: 32px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-sans: 'Roboto', 'Noto Sans TC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+}
+
+/* Color Assist Mode — Colorblind-safe traffic scale */
+[data-color-assist='true'] {
+  --traffic-free: #0072b2;
+  --traffic-light: #56b4e9;
+  --traffic-slow: #f0e442;
+  --traffic-congested: #e69f00;
+  --traffic-severe: #d55e00;
+}
+
+/* Dark Theme Semantic Surface & Text Tokens (Default — matching 1.0 Dashboard V1.3) */
+[data-theme='dark'] {
+  --bg-canvas: #131d22;
+  --bg-sidebar: #162228;
+  --bg-header: #162228;
+  --bg-card: #1e2c33;
+  --bg-card-hover: #24343c;
+  --bg-subcard: #25353d;
+  --bg-subcard-hover: #2c3e47;
+  --bg-input: #2b3a42;
+  --bg-input-focus: #32444d;
+  --bg-popover: #1c2930;
+  --bg-glass: rgba(24, 36, 42, 0.9);
+  --bg-tooltip: #111b20;
+  --bg-scrim: rgba(10, 16, 20, 0.68);
+  --bg-pill-subtle: #25353d;
+
+  --border-subtle: #283841;
+  --border-default: #334650;
+  --border-strong: #465d69;
+  --border-accent: #1d8aa3;
+
+  --text-primary: #f4f8fa;
+  --text-secondary: #aebcc3;
+  --text-tertiary: #8a9aa2;
+  --text-muted: #6c7d86;
+  --text-accent: #36aec2;
+
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.24);
+  --shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.48);
+  --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.42);
+}
+
+/* Light Theme Semantic Surface & Text Tokens (from DLS Color usage) */
+[data-theme='light'] {
+  --bg-canvas: #f1f5f7;
+  --bg-sidebar: #ffffff;
+  --bg-header: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafb;
+  --bg-subcard: #f5f8fa;
+  --bg-subcard-hover: #edf3f6;
+  --bg-input: #eef3f6;
+  --bg-input-focus: #ffffff;
+  --bg-popover: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.94);
+  --bg-tooltip: #18242a;
+  --bg-scrim: rgba(24, 36, 42, 0.45);
+  --bg-pill-subtle: #edf3f6;
+
+  --border-subtle: #e2e8eb;
+  --border-default: #d3dde2;
+  --border-strong: #aebcc3;
+  --border-accent: #0a819b;
+
+  --text-primary: #18242a;
+  --text-secondary: #52656e;
+  --text-tertiary: #6c7d86;
+  --text-muted: #8a9aa2;
+  --text-accent: #0a819b;
+
+  --shadow-card: 0 2px 10px rgba(24, 36, 42, 0.06);
+  --shadow-popover: 0 12px 32px rgba(24, 36, 42, 0.16);
+  --shadow-float: 0 6px 20px rgba(24, 36, 42, 0.14);
+}

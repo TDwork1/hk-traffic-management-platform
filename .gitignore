@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Raw FGDB binary archives (pre-extracted into server/data/*.json)
+data_raw/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
